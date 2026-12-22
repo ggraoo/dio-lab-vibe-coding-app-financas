@@ -1,4 +1,4 @@
-💡 1. Ideia do Aplicativo
+ 1. Ideia do Aplicativo
 
 O G&G BANK é um aplicativo de organização financeira pessoal que utiliza Inteligência Artificial (IA) para ajudar as pessoas a controlar seu dinheiro de maneira simples, prática e intuitiva.
 
@@ -6,39 +6,39 @@ A proposta é facilitar o gerenciamento das finanças por meio de uma conversa c
 
 Em vez de preencher planilhas ou formulários complicados, o usuário pode registrar seus gastos e receitas enviando mensagens como:
 
-💬 "Gastei R$ 45,00 no almoço."
+"Gastei R$ 45,00 no almoço."
 
 O assistente identifica o valor, registra a despesa e organiza automaticamente a informação.
 
 O principal objetivo é tornar a educação e a organização financeira mais acessíveis, utilizando a tecnologia para incentivar hábitos financeiros saudáveis.
 
-📱 2. Funcionalidades do Aplicativo
+2. Funcionalidades do Aplicativo
 
 O G&G BANK contará com cinco funcionalidades principais:
 
-✅ 1. Registro de receitas e despesas por chat
+ 1. Registro de receitas e despesas por chat
 
 O usuário poderá informar seus ganhos e gastos por mensagens, utilizando linguagem natural.
 
-✅ 2. Categorização automática
+2. Categorização automática
 
 A Inteligência Artificial identificará e organizará as despesas em categorias como alimentação, transporte, lazer, saúde e moradia.
 
-✅ 3. Controle financeiro mensal
+3. Controle financeiro mensal
 
 O aplicativo apresentará um resumo das receitas, despesas e saldo do mês, permitindo visualizar para onde o dinheiro está indo.
 
-✅ 4. Criação de metas financeiras
+4. Criação de metas financeiras
 
 O usuário poderá estabelecer objetivos, como economizar para uma viagem, comprar um produto ou criar uma reserva financeira.
 
 O aplicativo calculará quanto será necessário guardar mensalmente para atingir a meta.
 
-✅ 5. Dicas personalizadas de economia
+5. Dicas personalizadas de economia
 
 O assistente Gê analisará os gastos registrados e oferecerá sugestões simples para ajudar o usuário a economizar e organizar melhor seu orçamento.
 
-🎯 3. Público-Alvo
+ 3. Público-Alvo
 
 O G&G BANK é destinado principalmente a pessoas que desejam melhorar sua organização financeira, mas encontram dificuldades para utilizar aplicativos tradicionais ou planilhas.
 
@@ -57,7 +57,7 @@ O Gê funcionará como um assistente amigável, oferecendo uma experiência pers
 
 Além disso, o aplicativo terá uma interface moderna, intuitiva e acessível.
 
-💚 5. Objetivo do Projeto
+ 5. Objetivo do Projeto
 
 Democratizar a organização financeira pessoal, tornando o controle do dinheiro mais simples, inteligente e acessível para todos.
 
