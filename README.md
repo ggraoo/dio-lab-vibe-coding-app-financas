@@ -1,89 +1,64 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+💡 1. Ideia do Aplicativo
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
+O G&G BANK é um aplicativo de organização financeira pessoal que utiliza Inteligência Artificial (IA) para ajudar as pessoas a controlar seu dinheiro de maneira simples, prática e intuitiva.
 
-## ✨ O que é Vibe Coding
+A proposta é facilitar o gerenciamento das finanças por meio de uma conversa com o Gê, um assistente financeiro virtual.
 
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
+Em vez de preencher planilhas ou formulários complicados, o usuário pode registrar seus gastos e receitas enviando mensagens como:
 
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
+💬 "Gastei R$ 45,00 no almoço."
 
-## 🎯 Desafio
+O assistente identifica o valor, registra a despesa e organiza automaticamente a informação.
 
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
+O principal objetivo é tornar a educação e a organização financeira mais acessíveis, utilizando a tecnologia para incentivar hábitos financeiros saudáveis.
 
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
+📱 2. Funcionalidades do Aplicativo
 
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
+O G&G BANK contará com cinco funcionalidades principais:
 
-## 🪄 Etapas do Desafio
+✅ 1. Registro de receitas e despesas por chat
 
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
+O usuário poderá informar seus ganhos e gastos por mensagens, utilizando linguagem natural.
 
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
+✅ 2. Categorização automática
 
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
+A Inteligência Artificial identificará e organizará as despesas em categorias como alimentação, transporte, lazer, saúde e moradia.
 
-```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
+✅ 3. Controle financeiro mensal
 
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
+O aplicativo apresentará um resumo das receitas, despesas e saldo do mês, permitindo visualizar para onde o dinheiro está indo.
 
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
+✅ 4. Criação de metas financeiras
 
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
+O usuário poderá estabelecer objetivos, como economizar para uma viagem, comprar um produto ou criar uma reserva financeira.
 
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
-```
+O aplicativo calculará quanto será necessário guardar mensalmente para atingir a meta.
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+✅ 5. Dicas personalizadas de economia
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+O assistente Gê analisará os gastos registrados e oferecerá sugestões simples para ajudar o usuário a economizar e organizar melhor seu orçamento.
 
-### 2. Explorando o Lovable na Prática
+🎯 3. Público-Alvo
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
+O G&G BANK é destinado principalmente a pessoas que desejam melhorar sua organização financeira, mas encontram dificuldades para utilizar aplicativos tradicionais ou planilhas.
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+O público-alvo inclui:
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
+👩‍🎓 Jovens e estudantes: que estão começando a administrar seu próprio dinheiro.
+💼 Trabalhadores: que desejam acompanhar salários, despesas e economias.
+🛍️ Pessoas com dificuldades para controlar gastos: que precisam de uma ferramenta simples para organizar o orçamento.
+📱 Iniciantes em educação financeira: que procuram aprender a cuidar melhor do dinheiro.
+🎯 Pessoas com objetivos financeiros: que desejam economizar para realizar sonhos e projetos pessoais.
+🚀 4. Diferencial do G&G BANK
 
-### 3. Entregando o Desafio na DIO
+O grande diferencial do aplicativo é a organização financeira por meio de conversas com Inteligência Artificial.
 
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
+O Gê funcionará como um assistente amigável, oferecendo uma experiência personalizada, acolhedora e sem julgamentos.
 
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+Além disso, o aplicativo terá uma interface moderna, intuitiva e acessível.
 
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
+💚 5. Objetivo do Projeto
 
-## 💬 Conclusão
+Democratizar a organização financeira pessoal, tornando o controle do dinheiro mais simples, inteligente e acessível para todos.
 
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
+O G&G BANK não será uma instituição bancária e não realizará movimentações financeiras. Seu foco será ajudar os usuários a registrar despesas, acompanhar seus hábitos de consumo e planejar melhor o futuro financeiro.
